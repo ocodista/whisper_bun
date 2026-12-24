@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/ocodista/whisper_bun/actions/workflows/ci.yml/badge.svg)](https://github.com/ocodista/whisper_bun/actions/workflows/ci.yml)
 
+> **Note:** This project is no longer maintained. [Sussurro](https://github.com/ocodista/sussurro), a native macOS app for local Whisper transcription, is its maintained successor.
+
 Speak. See text appear. Copy automatically.
 
 ## Install
